@@ -36,12 +36,6 @@ namespace MultiThreading_and_Async_HW
 
             _numberGenerator.NumberGenerated += OnNumberGenerated;
             _numberGenerator.FibonacciGenerated += OnFibonacciGenerated;
-            _numberGenerator.SSSSS += Asssss;
-        }
-
-        public void Asssss(object ss, string s)
-        {
-
         }
 
         /* === Обработчики === */

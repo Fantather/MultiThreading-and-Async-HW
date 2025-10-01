@@ -18,7 +18,6 @@ namespace MultiThreading_and_Async_HW.NumbersGenerator
 
         public event EventHandler<EventArgsNumbersGenerator> NumberGenerated;
         public event EventHandler<EventArgsFibonacciGenerator> FibonacciGenerated;
-        public event EventHandler<string> SSSSS;
 
         public void StartGenerating(ManualResetEventSlim pauseEvent, CancellationToken token, int? min = 2, int? max = null)
         {
